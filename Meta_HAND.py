@@ -28,3 +28,6 @@ with HandLandmarker.create_from_options(options) as landmarker:
             break
     cap.release()
     cv2.destroyAllWindows()
+
+    # just to get hand recognised
+    
